@@ -1,3 +1,4 @@
+mini_shell
 一个支持单条管道和重定向的mini shell
 支持在x86_64 Linux系统上运行
 
